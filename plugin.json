@@ -1,0 +1,17 @@
+{
+  "name": "web-vue-nuxt-composables-guide",
+  "displayName": "Vue 3 Composition API and Nuxt Reusable Composables (Vue 3 Composition API và Nuxt Composables Tái sử dụng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-vue-nuxt-composables-guide",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Vue 3 Composition API and Nuxt Reusable Composables | Vue 3 Composition API và Nuxt Composables Tái sử dụng - Thiết kế component Vue 3 script setup gọn gàng và Nuxt 3/4 composables an",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-vue-nuxt-composables-guide (Vue 3 Composition API và Nuxt Composables Tái sử dụng) to my current task",
+    "Validate inputs and checklist for web-vue-nuxt-composables-guide"
+  ]
+}
